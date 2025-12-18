@@ -10,14 +10,21 @@
   <body>
     <div class="flex-container">
       <div class="title"><h1>Etch-a-Sketch</h1></div>
+      <div class="mode">Mode: Coloring</div>
       <div class="content">
         <div class="board"></div>
         <div class="buttons">
-          <button onclick="changeColor('Black')">Black</button>
-          <button onclick="changeColor('White')">Eraser</button>
-          <button onclick="changeColor('Gray')">Gray</button>
-          <button>Random</button>
-          <button>Reset</button>
+          <button class="blackButton" onclick="changeColor('Black')">
+            Black
+          </button>
+          <button class="eraserButton" onclick="changeColor('White')">
+            Eraser
+          </button>
+          <button class="grayButton" onclick="changeColor('Gray')">Gray</button>
+          <button class="randomButton" onclick="changeColor('Random')">
+            Random
+          </button>
+          <button class="resetButton" onclick="resetBoard()">Reset</button>
         </div>
         <div>
           <input
@@ -28,6 +35,7 @@
           />
           <button>Set Size</button>
         </div>
+        <div class="error">Input must be between 2 and 100</div>
       </div>
     </div>
     <script src="main.js"></script>
